@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="站点已迁移至 onori.cn，点击访问新站点。"
+    />
+    <meta name="theme-color" content="#f4f7f2" />
+    <title>站点已迁移 - 紫菜工坊</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --primary: #5f8966;
+        --primary-hover: #6f9e78;
+        --primary-dark: #3e6b4c;
+        --gray-600: #5f6c63;
+        --shadow-card: 0 25px 35px -12px rgba(0, 0, 0, 0.16);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        position: relative;
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        padding: 24px;
+        place-items: center;
+        overflow: hidden;
+        background: #f4f7f2;
+        color: #2d3a2f;
+        font-family: system-ui, "Segoe UI", "SF Pro Text", "Noto Sans SC",
+          sans-serif;
+      }
+
+      body::before,
+      body::after {
+        position: fixed;
+        z-index: 0;
+        width: 60vw;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(95, 137, 102, 0.09) 0%,
+          transparent 70%
+        );
+        content: "";
+        pointer-events: none;
+      }
+
+      body::before {
+        top: -30vw;
+        left: -20vw;
+      }
+
+      body::after {
+        right: -20vw;
+        bottom: -35vw;
+        opacity: 0.75;
+      }
+
+      main {
+        position: relative;
+        z-index: 1;
+        width: min(100%, 760px);
+      }
+
+      .migration-link {
+        display: block;
+        padding: clamp(36px, 8vw, 76px) clamp(24px, 7vw, 64px);
+        border: 1px solid rgba(95, 137, 102, 0.18);
+        border-radius: 28px;
+        background: rgba(255, 255, 255, 0.88);
+        box-shadow: var(--shadow-card);
+        color: inherit;
+        text-align: center;
+        text-decoration: none;
+        backdrop-filter: blur(12px);
+        transition:
+          transform 180ms ease,
+          box-shadow 180ms ease,
+          border-color 180ms ease;
+      }
+
+      .migration-link:hover {
+        transform: translateY(-4px);
+        border-color: rgba(95, 137, 102, 0.4);
+        box-shadow: 0 30px 42px -14px rgba(0, 0, 0, 0.2);
+      }
+
+      .migration-link:focus-visible {
+        outline: 3px solid var(--primary-hover);
+        outline-offset: 5px;
+      }
+
+      .eyebrow {
+        margin: 0 0 18px;
+        color: var(--primary);
+        font-size: 14px;
+        font-weight: 750;
+        letter-spacing: 0.16em;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(28px, 6vw, 48px);
+        font-weight: 750;
+        line-height: 1.5;
+        letter-spacing: 0.02em;
+      }
+
+      .domain {
+        display: inline-block;
+        color: var(--primary-dark);
+        overflow-wrap: anywhere;
+        text-decoration: underline;
+        text-decoration-color: rgba(95, 137, 102, 0.35);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 7px;
+      }
+
+      .hint {
+        margin: 28px 0 0;
+        color: var(--gray-600);
+        font-size: 15px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a
+        class="migration-link"
+        href="https://onori.cn"
+        aria-label="站点已经迁移到 https://onori.cn，点击访问新站点"
+      >
+        <p class="eyebrow">SITE MOVED</p>
+        <h1>
+          站点已经迁移到<br />
+          <span class="domain">https://onori.cn</span>
+        </h1>
+        <p class="hint">点击此处访问新站点 →</p>
+      </a>
+    </main>
+  </body>
+</html>
